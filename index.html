@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>現代象棋:ver.01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <header>
+            <h1>現代象棋</h1>
+            <div id="status">系統就緒</div>
+        </header>
+
+        <main>
+            <div id="chess-board"></div>
+            
+            <aside class="control-panel">
+                <div class="panel-section">
+                    <h3>特殊能力</h3>
+                    <div id="skill-buttons"></div>
+                </div>
+                
+                <div class="panel-section">
+                    <h3>系統操作</h3>
+                    <div class="action-grid">
+                        <button id="rule-btn" class="info-btn">規則說明</button>
+                        <button id="undo-btn" class="secondary-btn">悔棋</button>
+                        <button id="reset-btn" class="danger-btn">重置</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <div id="rule-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>—— 額外規則 ——</h2>
+            <ul class="rule-list">
+                <li><span>1.</span> 可消耗一步將兵變成傳送門，變成一個馬可以直接瞬移到那再跳的一個跳板。</li>
+                <li><span>2.</span> 不論是馬移動還是其他棋子移動，只要馬與另一棋子重疊，另一棋子會上馬，上馬後動馬時可選擇要動馬上的棋子下馬或是載著那個棋子移動馬 (馬被吃掉的話身上的棋子也會一起被吃掉)。</li>
+                <li><span>3.</span> 可犧牲一隻士將任意單位無敵一回合 (將要兩隻士，且如果馬無敵他身上的棋子也會一起無敵)。</li>
+                <li><span>4.</span> 象現在在我方變成可以走斜四方位的一格或兩格，過河後可走八方位的一格或兩格。</li>
+                <li><span>5.</span> 砲可以犧牲任意兩隻兵變成馬兩回合。</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="check.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
